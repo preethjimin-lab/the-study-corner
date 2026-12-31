@@ -1,0 +1,106 @@
+/* THE STUDY CORNER */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #fff9f7;
+    color: #49383b;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    background: #f5dfe5;
+    text-align: center;
+    padding: 65px 20px;
+    border-bottom: 1px solid #ead0d7;
+}
+
+header h1 {
+    font-size: 35px;
+    letter-spacing: 4px;
+    color: #714b58;
+}
+
+header p {
+    margin-top: 12px;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+section {
+    margin-bottom: 45px;
+}
+
+section h2 {
+    font-size: 23px;
+    color: #805563;
+    margin-bottom: 18px;
+    letter-spacing: 2px;
+}
+
+section > p {
+    margin-bottom: 20px;
+}
+
+/* SUBJECT CARDS */
+
+section div {
+    background: #ffffff;
+    padding: 22px;
+    margin: 15px 0;
+    border: 1px solid #eadde0;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+section div:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 18px #e9d8dd;
+}
+
+section div h3 {
+    color: #805563;
+    margin-bottom: 5px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #f5dfe5;
+    text-align: center;
+    padding: 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    section h2 {
+        font-size: 20px;
+    }
+
+    main {
+        padding: 25px 15px;
+    }
+}
